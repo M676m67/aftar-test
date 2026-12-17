@@ -1,0 +1,44 @@
+{
+  "defaultMember": {
+    "title": "عضو جديد",
+    "balance": 2500
+  },
+  "items": [
+    {
+      "id": "title-commander",
+      "name": "لقب قائد المجلس",
+      "category": "leadership",
+      "categoryLabel": "قيادة",
+      "icon": "👑",
+      "price": 1200,
+      "description": "لقب قيادي بارز يمنح حضورك هيبة خاصة ويُحدّث هويتك فوراً."
+    },
+    {
+      "id": "title-sovereign",
+      "name": "لقب صاحب السيادة",
+      "category": "elite",
+      "categoryLabel": "نخبة",
+      "icon": "⚜️",
+      "price": 850,
+      "description": "بطاقة نخبة مصممة للأعضاء الأكثر تأثيراً وتفاعلاً داخل النقابة."
+    },
+    {
+      "id": "title-strategist",
+      "name": "لقب مهندس القرار",
+      "category": "leadership",
+      "categoryLabel": "قيادة",
+      "icon": "◈",
+      "price": 700,
+      "description": "يعبّر عن الرؤية والتخطيط ويغيّر لقبك إلى صياغة مميزة."
+    },
+    {
+      "id": "title-vanguard",
+      "name": "لقب طليعة الصف",
+      "category": "special",
+      "categoryLabel": "خاص",
+      "icon": "✦",
+      "price": 450,
+      "description": "خيار مثالي لتجديد لقبك بأسلوب أنيق وبتكلفة متوازنة."
+    }
+  ]
+}
