@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b1020">
+  <title>ATLAS BANK — البنك</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="bank.css"><script src="bank.js" defer></script>
+</head>
+<body>
+  <header class="bank-top"><a class="bank-brand" href="index.html"><span class="brand-icon">A</span><span><b>ATLAS</b><small>FINANCIAL SERVICES</small></span></a><div class="bank-top-right"><span class="secure"><i></i> مساحة الأعضاء</span><a href="index.html" class="back-link">العودة للمتجر ↗</a></div></header>
+  <main class="bank-layout">
+    <aside class="side-panel"><div class="side-label">WORKSPACE</div><a class="side-item selected" href="#"><span>▦</span> نظرة عامة</a><a class="side-item" href="#activity"><span>↗</span> سجل العمليات</a><a class="side-item" href="index.html"><span>◇</span> متجر النقابة</a><div class="side-bottom"><div class="support-mark">?</div><div><b>تحتاج مساعدة؟</b><small>تواصل مع إدارة النقابة</small></div></div></aside>
+    <section class="bank-content">
+      <div class="welcome-row"><div><div class="crumb">ATLAS <span>/</span> BANK</div><h1>مساحتك المالية.</h1><p>مرحبًا بك في لوحة البنك الخاصة بأعضاء النقابة.</p></div><div class="date-chip"><span class="date-dot"></span> حساب تجريبي</div></div>
+      <section class="balance-card"><div class="balance-top"><span>إجمالي الرصيد المتاح</span><span class="card-chip">ATLAS <b>✦</b></span></div><div class="balance-value"><strong id="balance">2,450</strong><small>نقطة</small></div><div class="balance-footer"><div><small>رقم العضوية</small><b>ATL-000248</b></div><div><small>حالة الحساب</small><b class="account-status">● نشط تجريبيًا</b></div><div class="card-decoration">A</div></div></section>
+      <div class="bank-stats"><article><span class="stat-icon">↗</span><div><small>إجمالي الإضافات</small><b>+ 3,000 <i>نقطة</i></b></div></article><article><span class="stat-icon">↙</span><div><small>إجمالي المصروفات</small><b>− 550 <i>نقطة</i></b></div></article><article><span class="stat-icon">✦</span><div><small>مستوى العضوية</small><b>مميز <i>LEVEL 02</i></b></div></article></div>
+      <section class="activity-panel" id="activity"><div class="panel-heading"><div><span class="panel-kicker">TRANSACTION HISTORY</span><h2>آخر العمليات</h2></div><button id="refreshButton" class="refresh-button">تحديث ↻</button></div><div class="table-head"><span>العملية</span><span>التاريخ</span><span>القيمة</span><span>الحالة</span></div><div id="transactions"><div class="transaction"><span class="transaction-name"><i class="tx-icon incoming">↗</i><b>مكافأة النقابة</b></span><span>17 ديسمبر 2026</span><strong class="positive">+ 1,000</strong><em>مكتملة</em></div><div class="transaction"><span class="transaction-name"><i class="tx-icon outgoing">↙</i><b>شراء عنصر من المتجر</b></span><span>15 ديسمبر 2026</span><strong class="negative">− 250</strong><em>مكتملة</em></div><div class="transaction"><span class="transaction-name"><i class="tx-icon incoming">↗</i><b>إضافة رصيد</b></span><span>12 ديسمبر 2026</span><strong class="positive">+ 2,000</strong><em>مكتملة</em></div></div><div class="empty-note">يتم عرض العمليات التجريبية فقط في هذه النسخة.</div></section>
+      <div class="bank-footnote"><span>◇</span> ATLAS BANK — واجهة تجريبية غير متصلة بنظام مالي حقيقي.</div>
+    </section>
+  </main>
+</body>
+</html>
